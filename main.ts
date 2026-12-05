@@ -11,7 +11,7 @@
 // (cryptography scare, tech rout, liquidations; Fear & Greed at 8)
 // and recovered to the low $43,000s. A close back at $45,500 on
 // 7 December is the reclaim of the last settled close before the
-// flush: dip buyers defending the $42,000 reclaim push price back
+// flush: dip buyers defending the $42,000 low push price back
 // to the level the market had already accepted the day before.
 //
 // The grading sandbox has no network, so the text is a constant:
